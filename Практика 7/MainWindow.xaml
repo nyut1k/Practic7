@@ -19,6 +19,7 @@
             <Button Content="Отдых" Click="Rest_Click" Margin="0,5"/>
             <Button Content="Экзамен" Click="Exam_Click" Margin="0,5"/>
             <Button Content="Перезагрузка" Click="Reset_Click" Margin="0,15,0,5"/>
+            <Button Content="Задание (вариант 2)" Click="Task_Click" Margin="0,5"/>
         </StackPanel>
     </Grid>
 </Window>

@@ -139,5 +139,11 @@ namespace Практика_7
             student.Reset();
             MessageBox.Show("Данные сброшены.");
         }
+
+        private void Task_Click(object sender, RoutedEventArgs e)
+        {
+            Task task = new Task();
+            task.Show();
+        }
     }
 }

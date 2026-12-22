@@ -30,13 +30,24 @@ namespace Практика_7
                 this.active = active;
             }
 
+            public string GetStatus()
+            {
+                if (mark >= 4.5)
+                    return "отличник";
+                if (mark >= 3.5)
+                    return "хорошист";
+                if (mark >= 2.5)
+                    return "троечник";
+                return "двоечник";
+            }
+
             public override string ToString()
             {
                 return $"Студент: {name} {group}\n" +
-                       $"Средний балл: {mark:F1}\n" +
-                       $"Пропущено: {skips}\n" +
-                       $"Активность: {(active ? "активный" : "пассивный")}\n" +
-                       $"Экзаменов: {examCount}";
+                    $"Средний балл: {mark:F1} ({GetStatus()})\n" +
+                    $"Пропущено: {skips}\n" +
+                    $"Активность: {(active ? "активный" : "пассивный")}\n" +
+                    $"Экзаменов: {examCount}";
             }
 
             public void Attend(int count)
@@ -61,7 +72,7 @@ namespace Практика_7
             public void Reset()
             {
                 name = "Иванов Иван Иванович";
-                group = "БИТ-11";
+                group = "БИТ-1";
                 mark = 3.0;
                 skips = 0;
                 active = false;

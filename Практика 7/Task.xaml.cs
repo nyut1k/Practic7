@@ -37,7 +37,7 @@ namespace Практика_7
 
             if (tens == 2 || tens == 7 || ones == 2 || ones == 7)
             {
-                ResultText.Text = "В записи числа есть цифра 2 или 7";
+                ResultText.Text = "Есть цифра 2 или 7";
             }
 
             else
